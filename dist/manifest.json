@@ -1,0 +1,16 @@
+{
+    "manifest_version": 1,
+    "name": "aaa", 
+    "version": "0.0.1",
+    "author": "bbb", 
+    "description": "ddd",
+    "betterncm_version": ">=0.2.5",
+    "preview": "preview.png",
+    "injects": {
+        "Main": [ 
+            {
+                "file": "./main.js"
+            }
+        ]
+    }
+}
